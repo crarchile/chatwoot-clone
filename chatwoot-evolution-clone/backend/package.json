@@ -1,0 +1,22 @@
+{
+  "name": "chatwoot-evolution-backend",
+  "version": "1.0.0",
+  "description": "Backend proxy para Evolution API - Chatwoot Clone",
+  "main": "src/server.js",
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch src/server.js",
+    "start": "node src/server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "bcryptjs": "^2.4.3",
+    "jsonwebtoken": "^9.0.2",
+    "axios": "^1.7.2",
+    "ws": "^8.16.0",
+    "uuid": "^9.0.1",
+    "mongoose": "^8.4.1"
+  }
+}
